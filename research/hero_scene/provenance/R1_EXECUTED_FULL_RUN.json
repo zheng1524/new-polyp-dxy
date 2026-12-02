@@ -1,0 +1,33 @@
+{
+  "task": "TASK-V6-R1-MAINLINE-AND-FULL-RUN-B-001",
+  "manifest": "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/snapshots/29874fe61f59c429fb83d2377ab707c847992ef8/experiments/TASK-V6-R1-MAINLINE-AND-FULL-RUN-B-001/config/FULL_MANIFEST.json",
+  "minimum_free_bytes": 1073741824,
+  "reuse_old_results": false,
+  "approval_required": false,
+  "run_root": "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001",
+  "frontend": {
+    "policy": "real_ring_boundary-original_anchor_component-zero_plan_only_fallback-v1",
+    "include_photos": false
+  },
+  "cache": {
+    "root": "/home/liu/ring_first_3d_workspace/cache/v6_r1",
+    "allow_legacy_reads": false
+  },
+  "fixed_clean": true,
+  "baseline_records": "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/snapshots/29874fe61f59c429fb83d2377ab707c847992ef8/experiments/TASK-V6-R1-MAINLINE-AND-FULL-RUN-B-001/config/BASELINE_RECORDS.json",
+  "stage_peak_bytes": {
+    "prepare": 200000000,
+    "camera": 200000000,
+    "hero": 400000000,
+    "clean": 200000000,
+    "render": 200000000
+  },
+  "queue_priority": [
+    "GP_IIa_4.5mm_closed_R10_single_refY_005",
+    "GP_Ip_8.8mm_closed_R5_single_refY_005"
+  ],
+  "cad_sha256": {
+    "/home/liu/ring_first_3d_workspace/runs/m2f5_unified/cad/R10.npz": "56bac8793f1815aefefd6ea64f2aee36ef9315906d5217d40345d5880a46910f",
+    "/home/liu/ring_first_3d_workspace/runs/m2f5_unified/cad/R5.npz": "dee04ef59ba30a7c441e922a0d8de26645a7af2250885c2f44b17faf3fb901f6"
+  }
+}

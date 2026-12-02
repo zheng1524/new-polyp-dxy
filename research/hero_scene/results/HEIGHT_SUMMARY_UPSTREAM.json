@@ -1,0 +1,48 @@
+{
+  "group_N": 39,
+  "configuration_N": 65,
+  "group_status_counts": {
+    "NOT_EVALUABLE_NO_HERO": 4,
+    "SUPPORTED_BASE": 4,
+    "WEAK_BASE_DIAGNOSTIC": 31
+  },
+  "all_available_group_diagnostic": {
+    "N": 35,
+    "mean_error_mm": -0.33219420367686237,
+    "MAE_mm": 0.9134115030151403,
+    "median_absolute_error_mm": 0.7312557286567891,
+    "RMSE_mm": 1.14626203101416,
+    "MAPE_percent": 17.992909726395027,
+    "median_absolute_percentage_error_percent": 14.942066804466455,
+    "mean_signed_percentage_error_percent": 2.199682104508769,
+    "median_signed_percentage_error_percent": -7.072680331469202
+  },
+  "supported_base_group_only": {
+    "N": 4,
+    "mean_error_mm": 0.06715186520003913,
+    "MAE_mm": 0.9853994091719032,
+    "median_absolute_error_mm": 0.9927206612017008,
+    "RMSE_mm": 1.2588130586486614,
+    "MAPE_percent": 25.853968526376605,
+    "median_absolute_percentage_error_percent": 26.936395781327004,
+    "mean_signed_percentage_error_percent": 4.821840451721931,
+    "median_signed_percentage_error_percent": 11.438644605628706
+  },
+  "all_available_config_diagnostic": {
+    "N": 50,
+    "mean_error_mm": -0.5882523811220632,
+    "MAE_mm": 1.0429091491421927,
+    "median_absolute_error_mm": 0.8047680076468706,
+    "RMSE_mm": 1.3252757562347655,
+    "MAPE_percent": 17.79816370448259,
+    "median_absolute_percentage_error_percent": 14.96979613574419,
+    "mean_signed_percentage_error_percent": -2.9564939840434237,
+    "median_signed_percentage_error_percent": -8.35798594762677
+  },
+  "height_rule": "Full retained height span along the base normal: maximum minus minimum including points on both sides; same >0.3 mm gap / <=1% sparse-cluster exclusion; independent of base offset",
+  "GT_rule": "original Blender evaluated world coordinates converted to mm; max(Z)-min(Z); no registration, scaling, or nominal-height substitution",
+  "group_rule": "maximum available final configuration height, using only frozen HERO heights; no unqualified cross-video 3D merge",
+  "filtered_configuration_N": 3,
+  "excluded_point_N": 94,
+  "height_changed_configuration_N": 3
+}

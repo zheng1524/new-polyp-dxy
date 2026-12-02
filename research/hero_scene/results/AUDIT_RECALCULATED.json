@@ -1,0 +1,53 @@
+{
+  "group_N": 39,
+  "configuration_N": 65,
+  "evaluable_group_N": 35,
+  "unavailable_groups": [
+    "GP_Ip_2.9mm_closed_R5_single_refY",
+    "GP_Ip_4.7mm_closed_R5_single_refY",
+    "GP_Is_10.5mm_closed_R5_single_refY",
+    "GP_Is_14.0mm_closed_R10_single_refY"
+  ],
+  "group_MAE_mm": 0.9134115030151403,
+  "group_median_absolute_error_mm": 0.7312557286567891,
+  "video_N": 79,
+  "video_with_output_N": 62,
+  "trusted_HERO_source_N": 1153,
+  "A_to_B": {
+    "Ip20_R10_005": {
+      "common_pixels": 20631,
+      "target_mask_pixels": 24305,
+      "coverage": 0.8488376877185764,
+      "target_video": "GP_Ip_20.0mm_closed_R10_single_refY_005",
+      "transform": "IDENTITY_ALREADY_COMMON_COORDINATES"
+    },
+    "IIa14_R5": {
+      "common_pixels": 12628,
+      "target_mask_pixels": 14975,
+      "coverage": 0.8432721202003339,
+      "target_video": "GP_IIa_14.0mm_closed_R5_single_refY_005",
+      "transform": "IDENTITY_ALREADY_COMMON_COORDINATES"
+    },
+    "Is48_R5": {
+      "common_pixels": 3954,
+      "target_mask_pixels": 4358,
+      "coverage": 0.9072969251950436,
+      "target_video": "GP_Is_4.8mm_closed_R5_single_refY_004",
+      "transform": "IDENTITY_ALREADY_COMMON_COORDINATES"
+    },
+    "Ip62_R5": {
+      "common_pixels": 5879,
+      "target_mask_pixels": 8474,
+      "coverage": 0.6937691763039887,
+      "target_video": "GP_Ip_6.2mm_closed_R5_single_refY_004",
+      "transform": "IDENTITY_ALREADY_COMMON_COORDINATES"
+    },
+    "Ip56_R10_004": {
+      "common_pixels": 2866,
+      "target_mask_pixels": 4458,
+      "coverage": 0.6428891879766712,
+      "target_video": "GP_Ip_5.6mm_closed_R10_single_refY_004",
+      "transform": "IDENTITY_ALREADY_COMMON_COORDINATES"
+    }
+  }
+}

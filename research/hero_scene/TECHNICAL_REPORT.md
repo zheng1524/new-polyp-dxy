@@ -1,0 +1,25 @@
+# HERO scene migration: technical audit
+
+## Scope and provenance
+
+Target base: `zheng1524/new-polyp-dxy` `origin/main` at `75d58ca5b643fb4d8e0eb887b45ad0f056b0bb95`. All introduced paths are inside `research/hero_scene/`. The source repository and historical caches were read only. Frozen A/B gallery origin: TASK-AB `a105ccc36`; latest height origin: TASK-024 `82d7ca7e6`; historical body origin: TASK-023B `e9aa6d180`. Full commit and file digests are in [ASSETS.md](ASSETS.md).
+
+## Verified composition and invariants
+
+The [README table](README.md#actual-flow-and-composition-table) records each real stage entrance, upstream artifact, coordinate frame and downstream reader. The two display/height branches share the R1→M4→BASE-FIRST lineage but have **different sampling domains**. Five A/B panels take selected A/B surface/camera snapshots from TASK-021 or TASK-022; TASK-024 takes all 1,153 trusted HERO source instances and forms 65 configurations. An A/B panel cannot be used as a proxy for the full-height cloud.
+
+For both replayed cases, `AB_SURFACE.npz` A vertices were matched to the frozen source pool by `original_vertex_id` with maximum coordinate difference below 1e-9 mm. `AB_CAMERAS.npz`, pool and real-frame c2w agreed to 1e-10. A vertex RGB reconstructed from its actual source image matched the original PLY vertex RGB exactly. A and B surfaces are already in COMMON mm, so the legacy `render()` received a 4×4 identity transform, including for the cross-video case. The native A depth camera is transformed once by its recorded `T_local_to_common` and checked against the frozen A camera. `Is48_R5` target is video 004 and uses `RING_004.npz`; `Ip20_R10_005` target is video 005 and uses `RING_005.npz`.
+
+Target B Mask plays two separate roles. For the scene display, it prevents A-background triangles from filling B polyp pixels where A's own polyp triangles have no hit. For metrics, `evaluate()` defines target pixels as `B Mask == 1` and common support as `predicted A-polyp valid ∩ B polyp`. The display clipping does not enter coverage/RGB metrics, and B RGB/Mask do not color or erase A's polyp prediction. The target B Ring CAD is ray-tested for occlusion and drawn black only when visible before tissue. The RGB MAE is conditional on common pixels; B depth and independent geometric error are unavailable.
+
+## Independent arithmetic and actual replay
+
+The new [audit script](code/audit_tables.py) read the migrated per-configuration/per-group CSVs and frozen A/B JSON. It checked each evaluable configuration's `retained_max - retained_min`, each group's maximum available configuration, signed error versus original Blender GT height, and coverage from common/target counts. [Machine-readable output](results/AUDIT_RECALCULATED.json): 65 configurations, 39 acquisition groups, 35 evaluable, four `NOT_EVALUABLE_NO_HERO`; MAE **0.9134115030151403 mm**, median absolute error **0.7312557286567891 mm**. The R1 receipt independently records 79 videos, 62 with output, 1,153 trusted HERO sources; 17 videos are `SCIENTIFIC_ZERO`, not silently replaced. Group counts are acquisition denominators, not established independent specimen counts.
+
+The adapted original renderer was executed from this new directory on the workstation's frozen inputs for `Ip20_R10_005` and `Is48_R5`. A→A and B→B self-checks had nonzero support. Frozen and replayed A→B and self-check metric dictionaries match exactly, and both replay PNG SHA-256 values match the published originals byte-for-byte. Ip20 common/target = 20,631/24,305 = 0.8488376877; Is48 = 3,954/4,358 = 0.9072969252. Replay input digest **values** match the frozen record; two absolute path keys moved with the source checkout. [Replay JSON](results/LOCAL_REPLAY.json) and [two replay PNGs](figures/replay/) are retained.
+
+## Interpretation limits
+
+The height rule is the full retained point span along the frozen normalized base normal, including negative signed heights. The base plane offset cancels from max-minus-min, but normal orientation uncertainty remains. The sparse-island exclusion threshold is the pre-existing >0.3 mm gap and ≤1% component/population cap; 94 points in three configurations were excluded upstream. No GT was used to choose heights or configurations. GT heights use original Blender world Z; DXY identity corrections were retained. There are 25 distinct GT mesh hashes, so 39 acquisition groups are not 39 established independent lesions.
+
+The five A/B cases have no independent B depth. Their `independent_geometric_distance_mm` is `NaN / NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH`. Ip20 has three shared HERO parent frames across A/B. The historical full-solid IoU is an **evaluation-only Oracle rigid alignment**; no deployment pose is known. Is48's historical Oracle IoU 0.3343 and fitted 0.671/1.800 mm height show why high 2D reprojection coverage alone cannot certify full 3D shape or stalk. The historical 023B route consumed the corrected BASE-FIRST-003 sources and later head/arc stages, not raw M4 meshes. New stalk proposals were mostly rejected or retained as candidates; the visible surface remains the mainline.

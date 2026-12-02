@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/PREDICTION_FREEZE.json",
+      "sha256": "d9d710dfa635b609b0d2ffedd80f9679e6e1b41a9841951a5473ecc22ffdaba5"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/HEIGHT_POLICY.json",
+      "sha256": "c180a4348b27f5fb44e6ad96dd68178caebf3b93807216654aa9642662e3a267"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/SELECTED_HEIGHTS.json",
+      "sha256": "694f812933cc591cd1d3176446c53f3fafd6479a3e9c83e81ee052187a97874b"
+    }
+  ],
+  "filtered_configuration_N": 3,
+  "height_changed_N": 3,
+  "created_unix": 1796183022.480644,
+  "GT_geometry_read_in_this_selection": false
+}

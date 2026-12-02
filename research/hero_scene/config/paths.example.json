@@ -1,0 +1,7 @@
+{
+  "source_repo": "/home/liu/ring_first_3d_workspace",
+  "task21_cache": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021",
+  "task22_cache": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022",
+  "overlay_reference": "/home/liu/ring_first_3d_ab_scene/experiments/TASK-AB-FULL-SCENE-VIS-002/code/render_cases.py",
+  "python": "/home/liu/polyp_research/ring_anchor_3d/.venv/bin/python"
+}

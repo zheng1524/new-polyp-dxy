@@ -1,0 +1,794 @@
+[
+  {
+    "case": "Ip20_R10_005",
+    "A_source_id": "GP_Ip_20.0mm_closed_R10_single_refY_005__005_supported_ref00094",
+    "B_source_id": "GP_Ip_20.0mm_closed_R10_single_refY_005__005_supported_ref00703",
+    "A_video": "GP_Ip_20.0mm_closed_R10_single_refY_005",
+    "A_raw": 94,
+    "B_video": "GP_Ip_20.0mm_closed_R10_single_refY_005",
+    "B_raw": 703,
+    "A_parent_frames": [
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        94
+      ],
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        234
+      ],
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        375
+      ],
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        703
+      ]
+    ],
+    "B_parent_frames": [
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        187
+      ],
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        234
+      ],
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        375
+      ],
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        703
+      ]
+    ],
+    "shared_parent_frames": [
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        234
+      ],
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        375
+      ],
+      [
+        "GP_Ip_20.0mm_closed_R10_single_refY_005",
+        703
+      ]
+    ],
+    "source_mesh": "AB_SURFACE.npz face_source==0",
+    "target_self_mesh": "AB_SURFACE.npz face_source==1",
+    "transform": "IDENTITY_ALREADY_COMMON_COORDINATES",
+    "self_checks": {
+      "A_to_A": {
+        "target_Polyp_pixels": 26872,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 23897,
+        "common_pixels": 23897,
+        "uncovered_target_pixels": 2975,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.8892899672521584,
+        "common_fraction_image": 0.10371961805555556,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      },
+      "B_to_B": {
+        "target_Polyp_pixels": 24305,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 17781,
+        "common_pixels": 17781,
+        "uncovered_target_pixels": 6524,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.731577864636906,
+        "common_fraction_image": 0.07717447916666667,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      }
+    },
+    "A_to_B": {
+      "target_Polyp_pixels": 24305,
+      "all_image_pixels": 230400,
+      "prediction_valid_pixels": 20786,
+      "common_pixels": 20631,
+      "uncovered_target_pixels": 3674,
+      "predicted_outside_target_pixels": 155,
+      "target_coverage": 0.8488376877185764,
+      "common_fraction_image": 0.08954427083333333,
+      "outside_target_fraction_prediction": 0.007456942172616184,
+      "RGB_MAE_0_255": 22.087925936697204,
+      "RGB_median_0_255": 19.333333333333332,
+      "RGB_p95_0_255": 49.666666666666664,
+      "RGB_RMSE_0_255": 27.63276279633681,
+      "independent_geometric_distance_mm": null,
+      "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+      "GT_used": false,
+      "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+    },
+    "camera_baseline_mm": 14.883668303654018,
+    "optical_axis_angle_deg": 2.5094900066560544,
+    "background_display": {
+      "source": "FROZEN_A_HERO_NATIVE_DEPTH",
+      "native_depth_sha256": "0012e2804cb68f7e3d531e4205ae9cb0b9536e7a09a13f224c9f94677b6dd585",
+      "native_background_pixels": 194781,
+      "background_vertices": 194781,
+      "background_faces": 377990,
+      "native_depth_jump_limit_mm": 0.5,
+      "projected_background_pixels": 145486,
+      "candidate_pixels_excluding_A_polyp": 139944,
+      "B_polyp_pixels_clipped_for_display": 563,
+      "displayed_background_pixels": 139381,
+      "visible_B_Ring_CAD_pixels": 4427,
+      "status": "DISPLAY_ONLY; B_MASK_CLIPS_BACKGROUND_IN_TARGET_POLYP; NOT_IN_A_TO_B_METRICS"
+    },
+    "scale_5mm_at_median_Z_pixels": 54.69917755279885,
+    "GT_status": "NOT_USED",
+    "independent_target_depth": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+    "source_hashes": {
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/lineage/experiments/TASK-VIEW-OBSERVABILITY-GT-EVAL-001/code/reprojection.py": "0171f5a56d08ccce6c57cac8e04839c3ca9df5c3a4be9f1053a6920181d022d1",
+      "/home/liu/ring_first_3d_ab_scene/experiments/TASK-AB-FULL-SCENE-VIS-002/code/render_cases.py": "b06c7a5dd4fa49ee4a3ac1e3c85e8fda3484e5e0ddcac096857098f608fb607a",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Ip20_R10_005/registration/SELECTED.json": "8735bf1844b845f193171be7e8895b51de502393f575233fb7fc180bbc066137",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Ip20_R10_005/AB_SURFACE.npz": "32687057b476945a498a239b0374093c1441f8e5110614a205363b73d350c0a4",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Ip20_R10_005/AB_CAMERAS.npz": "40389fb718290d6b3d31ecbb111eb952f39edb75d76c5812b30a091f6e04c13e",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Ip20_R10_005/FRAMES.json": "9c9296686d4d2c697d9ceb4f15abff4a85ea0cd9a545ff51c563d1848558c6b0",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/SURFACE_FREEZE.json": "00bcee0e335d4f2c885e342a88e6c7d4e5d0ef70b09c386d5d33775a9349fac8",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Ip20_R10_005/pool/SOURCE_013.npz": "5c88ce4e7055d7b8b276858bec0a28896364183d6ae06c663341b88c31775961",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_20.0mm_closed_R10_single_refY_005/raw_000094.png": "06f97d6656cdbc7279ed03756a0aa94a71454d600d14378dc5124a9699f15f5f",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_20.0mm_closed_R10_single_refY_005/raw_000094_mask.png": "c8ee66812f16d5671ce29928fa99d8ba432b9f8a867041b1125e053d246a6455",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_20.0mm_closed_R10_single_refY_005/meshes/005_supported_ref00094_Polyp.ply": "60c658e83c31028ec589afe327093483cfad7103f5f2252e5f15862b68407b42",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Ip20_R10_005/RING_005.npz": "56bac8793f1815aefefd6ea64f2aee36ef9315906d5217d40345d5880a46910f",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Ip20_R10_005/pool/SOURCE_018.npz": "11215bdddaa0875486606c185b9f9d9324c7a3d0ef2e05782f2ca368f3fdef44",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_20.0mm_closed_R10_single_refY_005/raw_000703.png": "46cde46f04bcba554610259b628fd4e82ea8ca2e44a1d1529be4826ee6eadba4",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_20.0mm_closed_R10_single_refY_005/raw_000703_mask.png": "ba7f08676f20c897bcaee61d7c0a4fccdf6d97ff240fa4fa6de1f48a3f6bcd2a",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_20.0mm_closed_R10_single_refY_005/meshes/005_supported_ref00703_Polyp.ply": "63c7daa7673383bfd6915778577820fc2d65765ec74bda18ed02ea49210e1b93",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_20.0mm_closed_R10_single_refY_005/raw/005_supported_ref00094.npz": "0012e2804cb68f7e3d531e4205ae9cb0b9536e7a09a13f224c9f94677b6dd585",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/native/cleaning_protocol.json": "99c00fe52effa2589c21ad93c2f06a3b1c4d9c86c4c0c37b9bf5a2db33495b56",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Ip20_R10_005/A_BACKGROUND.npz": "0bc73abff9290fe1c0addfdc14ef3f1f2be785c77d291cf38700c572bb138e23"
+    },
+    "figure": "figures/Ip20_R10_005.png",
+    "figure_sha256": "30771596bc6354ac7438dcffda245568203cfdd8878c5fc375ddfdcc2f411134"
+  },
+  {
+    "case": "IIa14_R5",
+    "A_source_id": "GP_IIa_14.0mm_closed_R5_single_refY_005__005_supported_ref00571",
+    "B_source_id": "GP_IIa_14.0mm_closed_R5_single_refY_005__005_supported_ref01071",
+    "A_video": "GP_IIa_14.0mm_closed_R5_single_refY_005",
+    "A_raw": 571,
+    "B_video": "GP_IIa_14.0mm_closed_R5_single_refY_005",
+    "B_raw": 1071,
+    "A_parent_frames": [
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        500
+      ],
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        571
+      ],
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        619
+      ],
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        676
+      ]
+    ],
+    "B_parent_frames": [
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        571
+      ],
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        676
+      ],
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        928
+      ],
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        1071
+      ]
+    ],
+    "shared_parent_frames": [
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        571
+      ],
+      [
+        "GP_IIa_14.0mm_closed_R5_single_refY_005",
+        676
+      ]
+    ],
+    "source_mesh": "AB_SURFACE.npz face_source==0",
+    "target_self_mesh": "AB_SURFACE.npz face_source==1",
+    "transform": "IDENTITY_ALREADY_COMMON_COORDINATES",
+    "self_checks": {
+      "A_to_A": {
+        "target_Polyp_pixels": 12995,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 11646,
+        "common_pixels": 11646,
+        "uncovered_target_pixels": 1349,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.8961908426317815,
+        "common_fraction_image": 0.050546875,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      },
+      "B_to_B": {
+        "target_Polyp_pixels": 14975,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 7767,
+        "common_pixels": 7767,
+        "uncovered_target_pixels": 7208,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.5186644407345576,
+        "common_fraction_image": 0.0337109375,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      }
+    },
+    "A_to_B": {
+      "target_Polyp_pixels": 14975,
+      "all_image_pixels": 230400,
+      "prediction_valid_pixels": 13800,
+      "common_pixels": 12628,
+      "uncovered_target_pixels": 2347,
+      "predicted_outside_target_pixels": 1172,
+      "target_coverage": 0.8432721202003339,
+      "common_fraction_image": 0.054809027777777776,
+      "outside_target_fraction_prediction": 0.08492753623188405,
+      "RGB_MAE_0_255": 29.589457290676805,
+      "RGB_median_0_255": 24.0,
+      "RGB_p95_0_255": 67.66666666666667,
+      "RGB_RMSE_0_255": 37.40462089983726,
+      "independent_geometric_distance_mm": null,
+      "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+      "GT_used": false,
+      "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+    },
+    "camera_baseline_mm": 19.11769009861896,
+    "optical_axis_angle_deg": 15.430189557871241,
+    "background_display": {
+      "source": "FROZEN_A_HERO_NATIVE_DEPTH",
+      "native_depth_sha256": "50f203fe3255afd717c311c263d925fea98f227f76f20b754099dd22e77f7879",
+      "native_background_pixels": 209121,
+      "background_vertices": 209121,
+      "background_faces": 415652,
+      "native_depth_jump_limit_mm": 0.5,
+      "projected_background_pixels": 165514,
+      "candidate_pixels_excluding_A_polyp": 165514,
+      "B_polyp_pixels_clipped_for_display": 687,
+      "displayed_background_pixels": 164827,
+      "visible_B_Ring_CAD_pixels": 3922,
+      "status": "DISPLAY_ONLY; B_MASK_CLIPS_BACKGROUND_IN_TARGET_POLYP; NOT_IN_A_TO_B_METRICS"
+    },
+    "scale_5mm_at_median_Z_pixels": 67.16020795156665,
+    "GT_status": "NOT_USED",
+    "independent_target_depth": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+    "source_hashes": {
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/lineage/experiments/TASK-VIEW-OBSERVABILITY-GT-EVAL-001/code/reprojection.py": "0171f5a56d08ccce6c57cac8e04839c3ca9df5c3a4be9f1053a6920181d022d1",
+      "/home/liu/ring_first_3d_ab_scene/experiments/TASK-AB-FULL-SCENE-VIS-002/code/render_cases.py": "b06c7a5dd4fa49ee4a3ac1e3c85e8fda3484e5e0ddcac096857098f608fb607a",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/IIa14_R5/registration/SELECTED.json": "dc73086edb8d1db95654e876e23f60514de5e0aab3dd94a0cd614e6aa754b411",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/IIa14_R5/AB_SURFACE.npz": "12c0550b2c9204ed9df838b89ac11688a9750bdd2e7cbc3b5927fe93a86ca5c1",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/IIa14_R5/AB_CAMERAS.npz": "4806a3db5fb923970757bd1ff3d9d92ef7768b83687aa918102054049505120e",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/IIa14_R5/FRAMES.json": "459fa7c602b07ac619e916f77ccba046c6a1897c4febdcc6b138caa3210b9aef",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/IIa14_R5/pool/A.npz": "7ac8f3907ce0867fec55c3687959ddaeddc0ee56427f0254656fa1d458e8af57",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_IIa_14.0mm_closed_R5_single_refY_005/raw_000571.png": "dd95614808517f2933a3e821bf734a2338c2d3f4e65d7dd8fc551b2f6780a097",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_IIa_14.0mm_closed_R5_single_refY_005/raw_000571_mask.png": "80e1f9682065368b2fbbce182c094570007ca3e90fc6f2fc43c51faccd1d287e",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_IIa_14.0mm_closed_R5_single_refY_005/meshes/005_supported_ref00571_Polyp.ply": "6e67d446e6afb3fbb802d453345328f72da7164e916e61af016658623a473637",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/IIa14_R5/RING_005.npz": "cb3f92979eb0cf5fb4d3a99e531ebee9cce25dafc9847d36c3e4eb4a170402c7",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/IIa14_R5/pool/B.npz": "42bc53ab57a88c841c21e52da50641e9ac334db167a104ae6edaee7c6e75712f",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_IIa_14.0mm_closed_R5_single_refY_005/raw_001071.png": "a7626bbcc01d6415d6c94896818e33f482dade1774c053c95751b4d99c77fc5f",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_IIa_14.0mm_closed_R5_single_refY_005/raw_001071_mask.png": "4175706b77b6e879886392ea9858657b61b4a9bcbaccd941d3e22f4080ac920a",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_IIa_14.0mm_closed_R5_single_refY_005/meshes/005_supported_ref01071_Polyp.ply": "6a027b2b2bb4b85bded49a6598277086c8f7814cf8e4d3e9f585b2d4effd3451",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_IIa_14.0mm_closed_R5_single_refY_005/raw/005_supported_ref00571.npz": "50f203fe3255afd717c311c263d925fea98f227f76f20b754099dd22e77f7879",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/native/cleaning_protocol.json": "99c00fe52effa2589c21ad93c2f06a3b1c4d9c86c4c0c37b9bf5a2db33495b56",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/IIa14_R5/A_BACKGROUND.npz": "e22d522dd7ab093487d2afed0f67af85f068edcd77d1a8fb3ae78fe138453c92"
+    },
+    "figure": "figures/IIa14_R5.png",
+    "figure_sha256": "8c488a31f9878bc8e6eafcbad5e9b79225f0e4dffbc7f9873c70b45ccd4d3e3b"
+  },
+  {
+    "case": "Is48_R5",
+    "A_source_id": "GP_Is_4.8mm_closed_R5_single_refY_005__005_supported_ref00507",
+    "B_source_id": "GP_Is_4.8mm_closed_R5_single_refY_004__005_supported_ref00378",
+    "A_video": "GP_Is_4.8mm_closed_R5_single_refY_005",
+    "A_raw": 507,
+    "B_video": "GP_Is_4.8mm_closed_R5_single_refY_004",
+    "B_raw": 378,
+    "A_parent_frames": [
+      [
+        "GP_Is_4.8mm_closed_R5_single_refY_005",
+        211
+      ],
+      [
+        "GP_Is_4.8mm_closed_R5_single_refY_005",
+        338
+      ],
+      [
+        "GP_Is_4.8mm_closed_R5_single_refY_005",
+        507
+      ],
+      [
+        "GP_Is_4.8mm_closed_R5_single_refY_005",
+        592
+      ]
+    ],
+    "B_parent_frames": [
+      [
+        "GP_Is_4.8mm_closed_R5_single_refY_004",
+        378
+      ],
+      [
+        "GP_Is_4.8mm_closed_R5_single_refY_004",
+        755
+      ],
+      [
+        "GP_Is_4.8mm_closed_R5_single_refY_004",
+        844
+      ],
+      [
+        "GP_Is_4.8mm_closed_R5_single_refY_004",
+        881
+      ]
+    ],
+    "shared_parent_frames": [],
+    "source_mesh": "AB_SURFACE.npz face_source==0",
+    "target_self_mesh": "AB_SURFACE.npz face_source==1",
+    "transform": "IDENTITY_ALREADY_COMMON_COORDINATES",
+    "self_checks": {
+      "A_to_A": {
+        "target_Polyp_pixels": 5185,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 4721,
+        "common_pixels": 4721,
+        "uncovered_target_pixels": 464,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.9105110896817743,
+        "common_fraction_image": 0.02049045138888889,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      },
+      "B_to_B": {
+        "target_Polyp_pixels": 4358,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 2675,
+        "common_pixels": 2675,
+        "uncovered_target_pixels": 1683,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.6138136759981643,
+        "common_fraction_image": 0.011610243055555556,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      }
+    },
+    "A_to_B": {
+      "target_Polyp_pixels": 4358,
+      "all_image_pixels": 230400,
+      "prediction_valid_pixels": 4120,
+      "common_pixels": 3954,
+      "uncovered_target_pixels": 404,
+      "predicted_outside_target_pixels": 166,
+      "target_coverage": 0.9072969251950436,
+      "common_fraction_image": 0.017161458333333334,
+      "outside_target_fraction_prediction": 0.04029126213592233,
+      "RGB_MAE_0_255": 18.92724667003878,
+      "RGB_median_0_255": 18.666666666666668,
+      "RGB_p95_0_255": 36.333333333333336,
+      "RGB_RMSE_0_255": 22.382059423786437,
+      "independent_geometric_distance_mm": null,
+      "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+      "GT_used": false,
+      "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+    },
+    "camera_baseline_mm": 15.852226259475898,
+    "optical_axis_angle_deg": 25.169355410795262,
+    "background_display": {
+      "source": "FROZEN_A_HERO_NATIVE_DEPTH",
+      "native_depth_sha256": "c49124c6f26967cff68cfca0d03b51a382f146f0739fea866bf3612f5a4bceed",
+      "native_background_pixels": 211814,
+      "background_vertices": 211814,
+      "background_faces": 421185,
+      "native_depth_jump_limit_mm": 0.5,
+      "projected_background_pixels": 156851,
+      "candidate_pixels_excluding_A_polyp": 156851,
+      "B_polyp_pixels_clipped_for_display": 0,
+      "displayed_background_pixels": 156851,
+      "visible_B_Ring_CAD_pixels": 7234,
+      "status": "DISPLAY_ONLY; B_MASK_CLIPS_BACKGROUND_IN_TARGET_POLYP; NOT_IN_A_TO_B_METRICS"
+    },
+    "scale_5mm_at_median_Z_pixels": 95.10789905234591,
+    "GT_status": "NOT_USED",
+    "independent_target_depth": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+    "source_hashes": {
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/lineage/experiments/TASK-VIEW-OBSERVABILITY-GT-EVAL-001/code/reprojection.py": "0171f5a56d08ccce6c57cac8e04839c3ca9df5c3a4be9f1053a6920181d022d1",
+      "/home/liu/ring_first_3d_ab_scene/experiments/TASK-AB-FULL-SCENE-VIS-002/code/render_cases.py": "b06c7a5dd4fa49ee4a3ac1e3c85e8fda3484e5e0ddcac096857098f608fb607a",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/registration/SELECTED.json": "0a1be508f89ca75757d01c6b1226b8276a2eb1f85e7cf7520eac79ed2be77f2f",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/AB_SURFACE.npz": "dc5fcfc4cb41f6b05ae68307c840203b0b9243fc607435b24d8ae7e412f4c0cb",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/AB_CAMERAS.npz": "a65f068030cb95191f047ec369ae15a958364b4d4d0875bcf3a534277d815c4a",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/FRAMES.json": "f02115661fcfaab3adc49e27d6c145024f94578c9c9731f88c7152afc2aeda62",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/SURFACE_FREEZE.json": "00bcee0e335d4f2c885e342a88e6c7d4e5d0ef70b09c386d5d33775a9349fac8",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/pool/SOURCE_024.npz": "9fb00c874807076e272e3f2724d8d1b17a2106bf2ef486ac9fd3d8c618389ed6",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Is_4.8mm_closed_R5_single_refY_005/raw_000507.png": "7b349c9b6d197e6ea5505b0c4235d16fddf59d886989c7722d778ca34ed93363",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Is_4.8mm_closed_R5_single_refY_005/raw_000507_mask.png": "4cd66dc59b4a13d07989125223ceea57c3a9594bc5269fb83ecadd193f7e7d00",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Is_4.8mm_closed_R5_single_refY_005/meshes/005_supported_ref00507_Polyp.ply": "1138aebd9cc0cf8ca9028038e7c55cce30bf2c38d56b6c3e93d9285715152295",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/RING_005.npz": "033e63b64356213b8f174f9ac3d94cd2c4166115297fdbc972277d07f62b36a0",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/pool/SOURCE_010.npz": "a1604411161c9a7646d1eee2930775af6321bb0d743992f1e343e03b14625219",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Is_4.8mm_closed_R5_single_refY_004/raw_000378.png": "4a138dbf5a84d60f79b5fb8d721569ef3843b50d42d8a9210afe3aa034a4e750",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Is_4.8mm_closed_R5_single_refY_004/raw_000378_mask.png": "6f9d3cf5ed3b8ea4ea092b743fa214fc9e77cba871dd1f6ad69ed99715e28cc2",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Is_4.8mm_closed_R5_single_refY_004/meshes/005_supported_ref00378_Polyp.ply": "33393b26eaa7dbf587906d40720ab95c401e349988eafa84cfa083bae91d1671",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/RING_004.npz": "dee04ef59ba30a7c441e922a0d8de26645a7af2250885c2f44b17faf3fb901f6",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Is_4.8mm_closed_R5_single_refY_005/raw/005_supported_ref00507.npz": "c49124c6f26967cff68cfca0d03b51a382f146f0739fea866bf3612f5a4bceed",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/native/cleaning_protocol.json": "99c00fe52effa2589c21ad93c2f06a3b1c4d9c86c4c0c37b9bf5a2db33495b56",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-021/experiments/TASK-021-MULTI-HERO-HEAD-REFINEMENT/run/Is48_R5/A_BACKGROUND.npz": "bef1ed44dd19ae3480b5028ad219137022e3a6c6d06ab9f3a3dac221a2eb30f7"
+    },
+    "figure": "figures/Is48_R5.png",
+    "figure_sha256": "db0bb54571b15d6a9219351c113685ce14ba40928e319a71c2e4cd9e943c47ec"
+  },
+  {
+    "case": "Ip62_R5",
+    "A_source_id": "GP_Ip_6.2mm_closed_R5_single_refY_004__005_supported_ref00156",
+    "B_source_id": "GP_Ip_6.2mm_closed_R5_single_refY_004__005_supported_ref01173",
+    "A_video": "GP_Ip_6.2mm_closed_R5_single_refY_004",
+    "A_raw": 156,
+    "B_video": "GP_Ip_6.2mm_closed_R5_single_refY_004",
+    "B_raw": 1173,
+    "A_parent_frames": [
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        156
+      ],
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        235
+      ],
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        724
+      ],
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        860
+      ]
+    ],
+    "B_parent_frames": [
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        686
+      ],
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        724
+      ],
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        860
+      ],
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        1173
+      ]
+    ],
+    "shared_parent_frames": [
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        724
+      ],
+      [
+        "GP_Ip_6.2mm_closed_R5_single_refY_004",
+        860
+      ]
+    ],
+    "source_mesh": "AB_SURFACE.npz face_source==0",
+    "target_self_mesh": "AB_SURFACE.npz face_source==1",
+    "transform": "IDENTITY_ALREADY_COMMON_COORDINATES",
+    "self_checks": {
+      "A_to_A": {
+        "target_Polyp_pixels": 7716,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 6523,
+        "common_pixels": 6523,
+        "uncovered_target_pixels": 1193,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.845386210471747,
+        "common_fraction_image": 0.028311631944444443,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      },
+      "B_to_B": {
+        "target_Polyp_pixels": 8474,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 5509,
+        "common_pixels": 5509,
+        "uncovered_target_pixels": 2965,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.6501062072220911,
+        "common_fraction_image": 0.02391059027777778,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      }
+    },
+    "A_to_B": {
+      "target_Polyp_pixels": 8474,
+      "all_image_pixels": 230400,
+      "prediction_valid_pixels": 6125,
+      "common_pixels": 5879,
+      "uncovered_target_pixels": 2595,
+      "predicted_outside_target_pixels": 246,
+      "target_coverage": 0.6937691763039887,
+      "common_fraction_image": 0.025516493055555554,
+      "outside_target_fraction_prediction": 0.04016326530612245,
+      "RGB_MAE_0_255": 38.88251970289731,
+      "RGB_median_0_255": 39.666666666666664,
+      "RGB_p95_0_255": 71.0,
+      "RGB_RMSE_0_255": 44.42151401911861,
+      "independent_geometric_distance_mm": null,
+      "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+      "GT_used": false,
+      "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+    },
+    "camera_baseline_mm": 15.944093864744746,
+    "optical_axis_angle_deg": 49.93204946396553,
+    "background_display": {
+      "source": "FROZEN_A_HERO_NATIVE_DEPTH",
+      "native_depth_sha256": "e8cfa7e7f0de79f607ac9e87c7e2dbcacfd2386b390df81dcc111b6624f311df",
+      "native_background_pixels": 212593,
+      "background_vertices": 212593,
+      "background_faces": 409845,
+      "native_depth_jump_limit_mm": 0.5,
+      "projected_background_pixels": 97998,
+      "candidate_pixels_excluding_A_polyp": 96885,
+      "B_polyp_pixels_clipped_for_display": 340,
+      "displayed_background_pixels": 96545,
+      "visible_B_Ring_CAD_pixels": 8373,
+      "status": "DISPLAY_ONLY; B_MASK_CLIPS_BACKGROUND_IN_TARGET_POLYP; NOT_IN_A_TO_B_METRICS"
+    },
+    "scale_5mm_at_median_Z_pixels": 102.5215563702084,
+    "GT_status": "NOT_USED",
+    "independent_target_depth": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+    "source_hashes": {
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/lineage/experiments/TASK-VIEW-OBSERVABILITY-GT-EVAL-001/code/reprojection.py": "0171f5a56d08ccce6c57cac8e04839c3ca9df5c3a4be9f1053a6920181d022d1",
+      "/home/liu/ring_first_3d_ab_scene/experiments/TASK-AB-FULL-SCENE-VIS-002/code/render_cases.py": "b06c7a5dd4fa49ee4a3ac1e3c85e8fda3484e5e0ddcac096857098f608fb607a",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip62_R5/registration/SELECTED.json": "a8a125f6c5c5bb7a5b9f4046d3ed9e2a439d721f70a1484e512713083b02c3ec",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip62_R5/AB_SURFACE.npz": "b29579c1cfd14d926447d7dbabfae72181a9145b67fc3d2a7871426f881f0eb2",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip62_R5/AB_CAMERAS.npz": "972b90e7e8dfc59f3e0dc4a66e920c35a9a9a0a95e11bbd0cc3bc7c102bca8c2",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip62_R5/FRAMES.json": "1cf5d1e290ece3e8292fe6a727fe6b61986553c6b4c5e10264a25baa547608ff",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip62_R5/pool/A.npz": "028837e017fb0e0f169d182be5731951e1d9b20696ea985c79dce40d393fa54d",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_6.2mm_closed_R5_single_refY_004/raw_000156.png": "a72a8b155d0fc672c6bed61b8a54bfaa15bfcba4869221ab94dc2a0149a4a0f9",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_6.2mm_closed_R5_single_refY_004/raw_000156_mask.png": "b64633b640b3d6f2d03a9d23a20d5d4d1e198584d68cd9517e864dcba1f5f760",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_6.2mm_closed_R5_single_refY_004/meshes/005_supported_ref00156_Polyp.ply": "134f070683efd88558b4e0ba6d3c89ecd625b193afc705f7512668277a8d2049",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip62_R5/RING_004.npz": "dee04ef59ba30a7c441e922a0d8de26645a7af2250885c2f44b17faf3fb901f6",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip62_R5/pool/B.npz": "37612cb17a935b48885d58de00ffd74f7c3caeec63420f7e25366e3f1110b9f4",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_6.2mm_closed_R5_single_refY_004/raw_001173.png": "c13bf9ebe7929558451332065fc187b030bb1c16dc104838e13aa49f45d2dc6d",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_6.2mm_closed_R5_single_refY_004/raw_001173_mask.png": "e79b202e8bce3d9c3b4958b419ee9e43144da53d735eb94c0b38989e8e113e1d",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_6.2mm_closed_R5_single_refY_004/meshes/005_supported_ref01173_Polyp.ply": "165d8d616ed15cf8781b078e4157d0948e508f4ce934ae2680f231e3d979ebdf",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_6.2mm_closed_R5_single_refY_004/raw/005_supported_ref00156.npz": "e8cfa7e7f0de79f607ac9e87c7e2dbcacfd2386b390df81dcc111b6624f311df",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/native/cleaning_protocol.json": "99c00fe52effa2589c21ad93c2f06a3b1c4d9c86c4c0c37b9bf5a2db33495b56",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip62_R5/A_BACKGROUND.npz": "d0d77a57830430d59fcf4ee354e72b5a5e2b970d57a1e2407a68d56185ddec26"
+    },
+    "figure": "figures/Ip62_R5.png",
+    "figure_sha256": "af9fe4cc0982bce16d429e427fd69b4d66c0c063ab80ea4d5903e4d61965d966"
+  },
+  {
+    "case": "Ip56_R10_004",
+    "A_source_id": "GP_Ip_5.6mm_closed_R10_single_refY_004__005_supported_ref00000",
+    "B_source_id": "GP_Ip_5.6mm_closed_R10_single_refY_004__005_supported_ref00664",
+    "A_video": "GP_Ip_5.6mm_closed_R10_single_refY_004",
+    "A_raw": 0,
+    "B_video": "GP_Ip_5.6mm_closed_R10_single_refY_004",
+    "B_raw": 664,
+    "A_parent_frames": [
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        0
+      ],
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        354
+      ],
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        443
+      ],
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        463
+      ]
+    ],
+    "B_parent_frames": [
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        354
+      ],
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        443
+      ],
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        463
+      ],
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        664
+      ]
+    ],
+    "shared_parent_frames": [
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        354
+      ],
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        443
+      ],
+      [
+        "GP_Ip_5.6mm_closed_R10_single_refY_004",
+        463
+      ]
+    ],
+    "source_mesh": "AB_SURFACE.npz face_source==0",
+    "target_self_mesh": "AB_SURFACE.npz face_source==1",
+    "transform": "IDENTITY_ALREADY_COMMON_COORDINATES",
+    "self_checks": {
+      "A_to_A": {
+        "target_Polyp_pixels": 4028,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 3379,
+        "common_pixels": 3379,
+        "uncovered_target_pixels": 649,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.8388778550148958,
+        "common_fraction_image": 0.01466579861111111,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      },
+      "B_to_B": {
+        "target_Polyp_pixels": 4458,
+        "all_image_pixels": 230400,
+        "prediction_valid_pixels": 3079,
+        "common_pixels": 3079,
+        "uncovered_target_pixels": 1379,
+        "predicted_outside_target_pixels": 0,
+        "target_coverage": 0.6906684611933602,
+        "common_fraction_image": 0.013363715277777778,
+        "outside_target_fraction_prediction": 0.0,
+        "RGB_MAE_0_255": 0.0,
+        "RGB_median_0_255": 0.0,
+        "RGB_p95_0_255": 0.0,
+        "RGB_RMSE_0_255": 0.0,
+        "independent_geometric_distance_mm": null,
+        "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+        "GT_used": false,
+        "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+      }
+    },
+    "A_to_B": {
+      "target_Polyp_pixels": 4458,
+      "all_image_pixels": 230400,
+      "prediction_valid_pixels": 2869,
+      "common_pixels": 2866,
+      "uncovered_target_pixels": 1592,
+      "predicted_outside_target_pixels": 3,
+      "target_coverage": 0.6428891879766712,
+      "common_fraction_image": 0.012439236111111111,
+      "outside_target_fraction_prediction": 0.0010456605088881143,
+      "RGB_MAE_0_255": 28.6365433821819,
+      "RGB_median_0_255": 27.333333333333332,
+      "RGB_p95_0_255": 56.333333333333336,
+      "RGB_RMSE_0_255": 33.9782968510335,
+      "independent_geometric_distance_mm": null,
+      "geometric_distance_status": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+      "GT_used": false,
+      "RGB_status": "EVALUABLE_ON_COMMON_PIXELS"
+    },
+    "camera_baseline_mm": 31.991451059760763,
+    "optical_axis_angle_deg": 27.325268191528707,
+    "background_display": {
+      "source": "FROZEN_A_HERO_NATIVE_DEPTH",
+      "native_depth_sha256": "d3e940c76796b5b1e6bd8de368cad82d9076d1eb25bfa23493e8adbeb32160f0",
+      "native_background_pixels": 216815,
+      "background_vertices": 216815,
+      "background_faces": 408840,
+      "native_depth_jump_limit_mm": 0.5,
+      "projected_background_pixels": 121522,
+      "candidate_pixels_excluding_A_polyp": 120803,
+      "B_polyp_pixels_clipped_for_display": 555,
+      "displayed_background_pixels": 120248,
+      "visible_B_Ring_CAD_pixels": 5639,
+      "status": "DISPLAY_ONLY; B_MASK_CLIPS_BACKGROUND_IN_TARGET_POLYP; NOT_IN_A_TO_B_METRICS"
+    },
+    "scale_5mm_at_median_Z_pixels": 71.17254610099155,
+    "GT_status": "NOT_USED",
+    "independent_target_depth": "NOT_EVALUABLE_NO_INDEPENDENT_TARGET_DEPTH",
+    "source_hashes": {
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/lineage/experiments/TASK-VIEW-OBSERVABILITY-GT-EVAL-001/code/reprojection.py": "0171f5a56d08ccce6c57cac8e04839c3ca9df5c3a4be9f1053a6920181d022d1",
+      "/home/liu/ring_first_3d_ab_scene/experiments/TASK-AB-FULL-SCENE-VIS-002/code/render_cases.py": "b06c7a5dd4fa49ee4a3ac1e3c85e8fda3484e5e0ddcac096857098f608fb607a",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip56_R10_004/registration/SELECTED.json": "21a093465acf34e48d9ba8b9f2feb506a1baf285f9efa348d2cf8b5cce6beca9",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip56_R10_004/AB_SURFACE.npz": "2d1c2effde4c76b325dfb9f9a20c2d154debacdbe9de91b4fce75789a0437ae2",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip56_R10_004/AB_CAMERAS.npz": "f1882655e6e3df477394389cbf3d997d6884dbb6fc000006528fda42bec0bc98",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip56_R10_004/FRAMES.json": "61ae57e198a34930fe55c981f451bca20697c63ba6bfb3e1ba83976d23e08b0c",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip56_R10_004/pool/A.npz": "993a4114e344e893734c218a3318912c7e9a98b9a99b5f4703dd00c812eed317",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_5.6mm_closed_R10_single_refY_004/raw_000000.png": "b0b64d53277e1f7ff86058e62016366761a596fa5adba886776379d04d983f21",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_5.6mm_closed_R10_single_refY_004/raw_000000_mask.png": "e64e9ce4ca8d7b73835041f5e272b5c270beabf68960e36099a68aa929448765",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_5.6mm_closed_R10_single_refY_004/meshes/005_supported_ref00000_Polyp.ply": "6576b1a7eb301ad9cad5031843db17034c1dbbc96d7b66e6bda721a0b3198f96",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip56_R10_004/RING_004.npz": "56bac8793f1815aefefd6ea64f2aee36ef9315906d5217d40345d5880a46910f",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip56_R10_004/pool/B.npz": "186042960f395874424cf1b4c36fbc46485364fdab3b70c983ddb5d04bd2e21a",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_5.6mm_closed_R10_single_refY_004/raw_000664.png": "6e75fc5be0237cf40a1efcf5cab8615c55d00bc560dadffed95e02d41d9d8fd2",
+      "/home/liu/ring_first_3d_workspace/cache/v6_r1/prepared/GP_Ip_5.6mm_closed_R10_single_refY_004/raw_000664_mask.png": "76b1005245872af35e8cbeb58e21d2145d40ba0fc5c662ec0c70943c72522ac6",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_5.6mm_closed_R10_single_refY_004/meshes/005_supported_ref00664_Polyp.ply": "a961045174d50733e0ebcadf15fcac038a67de15e36a5084fd370c9691f2c264",
+      "/home/liu/ring_first_3d_workspace/runs/v6_r1_full_b_001/HIST/GP_Ip_5.6mm_closed_R10_single_refY_004/raw/005_supported_ref00000.npz": "d3e940c76796b5b1e6bd8de368cad82d9076d1eb25bfa23493e8adbeb32160f0",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-AB-FROZEN-HERO-REPROJECTION-001/src/ring_first_3d/mainline/native/cleaning_protocol.json": "99c00fe52effa2589c21ad93c2f06a3b1c4d9c86c4c0c37b9bf5a2db33495b56",
+      "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-023B-FAST-STAGED-UPDATE/head_inputs/Ip56_R10_004/A_BACKGROUND.npz": "3fac4c606a2a73e765c2686efef162605975cc9990283a2c20f0673d519a0696"
+    },
+    "figure": "figures/Ip56_R10_004.png",
+    "figure_sha256": "3f4d760eb2cd312b19b5c04470a52750021e74feefcd34b3ad120bc2863916ad"
+  }
+]

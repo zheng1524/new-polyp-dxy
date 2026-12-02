@@ -1,0 +1,271 @@
+{
+  "created_unix": 1796178532.6222334,
+  "elapsed_seconds": 49.95104932785034,
+  "configuration_N": 65,
+  "group_N": 39,
+  "source_N": 1153,
+  "GT_geometry_read": false,
+  "files": [
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_14.0mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "6e0803a80e805b808c2107da7088837d13dddd53d05c25632f5795482bac0e50"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_14.0mm_closed_R5_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "10f8b39e501b98036bc325efacf1525caf25f077b0d00733556bafc50333c91a"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_22.0mm_closed_R10_single_refY__006/MEASUREMENT.json",
+      "sha256": "53b83e13f3c7b6a64c2534ef348f2b7f89b325cd8f02f7687811d62dda1e30bd"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_22.0mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "85205bd2f3c0b81514f07cdfae9bea41266dca367da9b7ceb2cfb8d64f3e2c77"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_22.0mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "a5e9a502ff843048a07b2e260a1db2141a8fbc01693b7ff9f834320952a6aa14"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_22.0mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "2fe6078f36f2a98cd3e110fcd919c76267f101436e1e87d980cad78a352c7177"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_4.5mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "0f109e491e59bcd6b337f394cadead33760862c86eab441978988254cebc4b98"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_5.2mm_closed_R10_single_refY__001/MEASUREMENT.json",
+      "sha256": "ef27bb138106d90f979ffcf25e7117eceab3832e6db6bcd527fcea457b43bc1c"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_5.2mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "03a77dc35f5404f53b06c0b7a58071743c7af158ad49b4c471d196ff2ece84e0"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_9.5mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "69ad4242d4b56ecdbed04f11b05de69679f545479d10f954ac3b63ae928e4537"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_9.5mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "b5664fe50c551f6c2c9cd051276ac908a60469f6283d458e3bdd66535ff23c94"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_IIa_9.5mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "8f8ef32df3b27066c365f25f462c48d68e1419b38565ec65a8dde53e9dea722a"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_10.3mm_closed_R5_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "0ac9d10a9e00a7970ae79f9ccb568ed2c5d388a950ac7f61bb21b3a3d6c0274d"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_12.0mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "abac0f1a501b8c6d7fc3a39ed5aaf6dbbf51d3ebbff470082287c0e6de306319"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_12.0mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "6df89c4a2f3d277df3bbb29dca987b4e9a4effcfdae601aa9165c768ad3efa65"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_12.0mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "3828fc92f8d54ffc4e18ce5c72cff04ef90b28b5ea291bf260a795370d96f19a"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_12.0mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "7a24f558b51d8a11e50437943c74708864f67bcceda5002aa7015c4fab8b1604"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_2.9mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "606e1384926f28520b689881fc95ed77eb32e01016f036e20c153e7ee2b91f57"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_2.9mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "fd7efb7720a4ff2f7b45e04dec6f42f503c395b059ec646c6ab133ff20f1089e"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_2.9mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "486856c63e42218d19566d78f285a135e73a91527f9fed1bb221be977093ce86"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_20.0mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "46b5cd00d0e85fca1f764d78c42ad28a2e8424bdce7e012f9b71e9525542523b"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_20.0mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "132a8045a39d492213cd0562dabf576723460d66fc3fa38d4b3ca817b9223b82"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_4.0mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "87c80474fceaa766c12ba279e520620fd9af3ec4c9ca6c4eed0bb05f52346b81"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_4.0mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "b786b97bca78273ad4269924c51d50319bf9572addda798eccd5ce0042b2bbdf"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_4.0mm_closed_R5_single_refY__007/MEASUREMENT.json",
+      "sha256": "de92e22a10aff99d1c30e726015842b244d04077b45b63702ebe625a7df4fcf4"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_4.0mm_closed_R5_single_refY__JOINT_005_006/MEASUREMENT.json",
+      "sha256": "0cb2da450149eb01f18cea4056ec2a547340bfa7245c081cc8e68d94d5a47b59"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_4.7mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "a6333aeef0a14a2ff62b787d84d77ad2f7136e45fa833f4a223d5ca8848e5b90"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_4.7mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "6ab03173be38a1f209a19338a8f35a4d2eb4b65c9fc0acf1a080815c3e475833"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_5.6mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "46080b26ae791c7c610c07d65aac70135424667035fb020a57631ef7c5121e0b"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_5.6mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "c6ee98b2407db7b0495e1a2e6b70455d504bf6704d2718eb79d5793aad00bdb9"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_6.2mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "192c69c70842f7817e2b0a3444cc44b25384f35f402abeaaa3ab9d84edb0cc76"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_6.2mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "ca691ce210f9b2345bf2adf3998a13427321335b90a714954582f577b7f1ebe5"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_6.2mm_closed_R5_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "c4c2d0a1c1df2a5aa1e38a734a4fc5ebc56579a8313b73ac14440bc84772c601"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_6.4mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "a33afa5b9dd8151ea9b131badc6cc6635986a7ddb4754cac77b180d82e0242f8"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_7.1mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "2082ef24fc601625bb153b303c4739de582a6be31a5bbedb166ae4688c06d679"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_7.1mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "540e9d8e4005c39a145390b269149e5ca243a6af5fd03d11cd1b9db5bd6d290e"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_8.8mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "aab2fefdde20dc01b835387e78962a93c38b031caa008d8a192104322dda3b0a"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_8.8mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "c931ffe90818d33b00f2a70644b25d42ecf0ec213a7f4974f659590ffcc0c36e"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_8.8mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "83bf1d7f1f0b8338da540affc7fe0455ebe964fe5b93d10abe960304d179aee1"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_9.7mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "a9e14f38a5d7ca962ccd96fac38dacfb4bc2ddf29b147cb8f2676e0fe1f44db7"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Ip_9.7mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "68de2a7749ddb0feebdfb17ee9511692cb8eb90655778c8ba471bf909e067299"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_10.5mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "5bfa6806cabd6c4ab0877ef681ab81ec9656aeb25db6d897eaed244644389c9b"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_10.5mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "2cc011b188a98a4c4823b773f4f5e3f72f7fc339d0546d898433980e0fd3d4df"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_10.5mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "d89a80082c1ecd4c42e0f712a836189c6686d6ce8b0632c4d70635d876ea7de6"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_10.5mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "e24a910a7c6ed36cf079409526370411016f1f0b120db954e52354fd05e22ee4"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_14.0mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "eafe540eb3dfc11eee80d1f8405a92bf22ce5bfb7c63c43133c096acb53824f9"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_14.0mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "004380217a6a9a56ea5d6c6b6433c7d5601d61be00f3bcc111f52d264bb392af"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_14.0mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "f9c7e998bd3e18d1ddb9bd62ce0efa760045bff1e7df070a4457087c9f6bef18"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_14.0mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "c9e9323308a325c4b9b2aae93ade0030dcdecbdc06474e066324a021409e7255"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_18.0mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "3232fdb5908fd1c4c2ad7245cb4d12be54d19a3250eb6ca6f36ee2a3ae1a656e"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_18.0mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "4d3fe1b77a2c92f9f2f54f1a2f1a915ca35afa5acf310eb5dd21cf419985d906"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_18.0mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "6246e8bd5c420991c69fb3f7b3cbf3f77d41be0af197ac93ae57c64de8343aea"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_18.0mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "c2b9539e274597df30dbc20a31b28f0a6884f9b1955f620dd1ea33c58ba7a9cf"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_4.8mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "dc43761805563502e6b6e8940669635505a9c7c0af7eb6df8cddb6af0cae0ba7"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_4.8mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "913ad9ed35fe7c22e468bfcfc308e885b8bc831b07f4ca955ace1e98fe7e18dc"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_4.8mm_closed_R5_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "b01091a07b6262dc6c48c935e1d62663d132a48893c76c92e4ad55453b62845d"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_6.5mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "b09ad613d7bbe6a6d2b1ee693ae1ab5bf95e90ecda0e55dcab81aeaa9c2ac159"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_7.0mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "841d086d9b4fde22d34997ba6ed59fb257d1fa7e27a8bf3ef6cd3ac0566c792e"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_7.0mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "85b94765d742a2bbb055bbcafe7a7e58fa71a01d3311423ca17069ce02a36145"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_7mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "740d5a30917ec0af73aa9f019b32b132f27cf01730a737cf1a7051487a2638f0"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_8.8mm_closed_R10_single_refY__004/MEASUREMENT.json",
+      "sha256": "e22e6cb2ad209ae268380c6a185bf98f661910da46ac3eb8337828858bac61fb"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_8.8mm_closed_R10_single_refY__005/MEASUREMENT.json",
+      "sha256": "552ff62119c074bf90d764aecd77720aea09c3710dfdfcb2ee792daf120a5b99"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_8.8mm_closed_R5_single_refY__004/MEASUREMENT.json",
+      "sha256": "6bf0ef5a44a2f4ebb3c078547111caf979bf4c2e0c21d91c765956cd25f5510c"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_8.8mm_closed_R5_single_refY__005/MEASUREMENT.json",
+      "sha256": "a108188a07c8373745a3b75a46a07b934928a068e5d189aa0bf16bc99bb57843"
+    },
+    {
+      "path": "/home/liu/.config/superpowers/worktrees/ring_first_3d_workspace/TASK-022/experiments/TASK-024-REGISTERED-HERO-HEIGHT/run/GP_Is_9.79mm_closed_R10_single_refY__JOINT/MEASUREMENT.json",
+      "sha256": "b7e55aa2f241aad72af242f49f9d2d751bb53b694bb6c90587982a8ce3d2e682"
+    }
+  ],
+  "policy": "all frozen trusted HERO sources; replay 003 registration; no new optimization; group maximum independent of GT"
+}

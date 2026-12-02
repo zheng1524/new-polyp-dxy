@@ -1,0 +1,12 @@
+{
+  "version": "height_distribution_v3_full_span",
+  "rule": "Project all referenced trusted HERO vertices onto the normalized base normal. Split sorted signed heights at gaps >0.3 mm. Exclude isolated components only if each contains <=1% of points AND their combined population is <=1%; otherwise retain them. All points above and below the base are included. Final height is retained maximum minus retained minimum along the base normal; the base supplies direction only.",
+  "gap_threshold_mm": 0.3,
+  "minority_fraction_cap": 0.01,
+  "point_distribution": "All source-specific trusted vertices; no area weighting or overlap deduplication. P99 is diagnostic only.",
+  "authorization": "User: 基底上下所有点云都统计进去；沿基底法向取剔除少量严重离群点后的完整高度跨度",
+  "scope": "same rule for all configurations; group maximum of final heights; no geometry deletion or refitting",
+  "post_review_revision": true,
+  "GT_threshold_tuning": false,
+  "limitations": "Conservative 1-D isolated-component heuristic, not a calibrated statistical outlier test. Continuous spikes can survive; a genuine isolated sparse tip can be excluded. Source overlap and sampling density affect counts. Base translation has no effect on the span; base-normal orientation error can still affect the projection."
+}
